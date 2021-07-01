@@ -1,3 +1,4 @@
+# Documentation
 ## Functions in [sudokupy](https://github.com/Raj-Srikar/pysudoku/blob/master/src/pysudoku/__init__.py) package
 
 ### all_combinations(li)
