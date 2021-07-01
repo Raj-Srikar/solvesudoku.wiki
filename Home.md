@@ -1,5 +1,5 @@
 # Documentation
-## Functions in [sudokupy](https://github.com/Raj-Srikar/pysudoku/blob/master/src/pysudoku/__init__.py) package
+## Functions in [solvesudoku](https://github.com/Raj-Srikar/solvesudoku/blob/master/src/solvesudoku/__init__.py) package
 
 ### all_combinations(li)
 Intitializes the 'combo_recursion' function, which will append the final list to the list, 'return_list'.
